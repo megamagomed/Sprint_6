@@ -1,0 +1,1 @@
+{"uuid": "be578dee-1aad-41fe-9eef-85cd7d5a7a03", "children": ["ca3e4ba5-8954-4f54-9c18-712942740a75"], "befores": [{"name": "open_main_page", "status": "passed", "steps": [{"name": "Клик по кнопке 'да все привыкли'", "status": "passed", "start": 1768244017819, "stop": 1768244017946}], "start": 1768244016792, "stop": 1768244017946}], "start": 1768244016792, "stop": 1768244018088}
